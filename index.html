@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - log in or sign up</title>
+
+    <style>
+        .parent1{
+            display: flex;
+            flex-wrap: wrap;
+            flex-flow: row;
+            align-items: center;
+            margin-left: 17%;
+        }
+        .child1{
+            margin-top: 7%;
+        }
+        .child1 h1{
+            font-size: 80px;
+            color: #1877F2;
+            font-family: Arial, Helvetica, sans-serif, Times, serif;
+            margin-bottom: -30px;
+        }
+        .child1 p{
+            font-size: 35px;
+            width: 600px;
+        }
+        .child2{
+            border-radius: 15px;
+            width: 490px;
+            margin-left: 98px;
+            text-align: center;
+            padding: 8px 6px;
+            margin-top: 30%;
+            height: 380px;
+            outline: none;
+            background-color: white;
+        }
+        .child2 input{
+            width: 425px;
+            height: 40px;
+            padding: 10px 10px;
+            margin-top: 8px;
+            margin-bottom: 7px;
+            border-radius: 15px;
+            border-color: #1877F2;
+            outline: none;
+            font-size: 23px;
+        }
+        .child2 button{
+            width: 440px;
+            height: 58px;
+            margin-top: 7px;
+            margin-bottom: 23px;
+            border-radius: 7px;
+            background-color: #1877F2;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+        }
+        .child3 a{
+            text-decoration: none;
+            color: #1877F2;
+        }
+        .child4 button{
+            background-color: #36A420;
+            border: none;
+            margin-top: 18px;
+        }
+        .child5{
+            margin-left: 120px;
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body style="background-color: lightblue;">
+    <form action="signup.html" target="_self"></form>
+    <div class="parent1">
+        
+        <div class="child1">
+            <h1>facebook</h1>
+            <p>Facebook helps you connect and share 
+                with the people in your life.</p>
+        </div>
+
+        <div>
+            <div class="child2" >
+                <input type="text" placeholder="Email address or phone number">
+                <input type="password" placeholder="Password">
+                <a href="success.html"><button>Log in</button></a>
+                <div class="child3">
+                    <a href="forgotpassword.html">Forgotten Password?</a>
+                </div>
+                <hr>
+                <div class="child4">
+                    <a href="signup.html"><button style="width: 300px;">Create new Account</button></a>
+                </div>
+            </div>
+            <div class="child5">
+                <p>Create a page for a celebrity, brand or business.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
